@@ -4,6 +4,8 @@ import time
 import math
 import numpy as np
 
+import utils.transport
+import utils.session
 class poseDetector():
     
     def __init__(self, mode=False, smooth=True, detectionCon = 0.5, trackingCon=0.5):
